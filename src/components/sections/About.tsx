@@ -1,6 +1,8 @@
 import Image from "next/image";
 import styles from "./About.module.css";
 
+import { assetPath } from "@/utils/assetPath";
+
 export default function About() {
   return (
     <section id="about" className={styles.about}>
@@ -10,7 +12,7 @@ export default function About() {
 
           <div className={styles.image}>
             <Image
-              src="/images/studio/about.webp"
+              src={assetPath("/images/studio/about.webp")}
               alt="French manicure carefully crafted at House of Nails"
               fill
               sizes="(max-width: 767px) 100vw, 480px"

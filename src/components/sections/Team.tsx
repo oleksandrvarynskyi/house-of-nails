@@ -1,41 +1,43 @@
 import Image from "next/image";
 import styles from "./Team.module.css";
 
+import { assetPath } from "@/utils/assetPath";
+
 const teamMembers = [
   {
     name: "Anna",
     role: "Studio Owner",
-    image: "/images/team/anna.webp",
+    image: assetPath("/images/team/anna.webp"),
   },
   {
     name: "Iryna",
     role: "Top Artist",
-    image: "/images/team/iryna.webp",
+    image: assetPath("/images/team/iryna.webp"),
   },
   {
     name: "Diana",
     role: "Top Artist",
-    image: "/images/team/diana.webp",
+    image: assetPath("/images/team/diana.webp"),
   },
   {
     name: "Olga",
     role: "Top Artist",
-    image: "/images/team/olga.webp",
+    image: assetPath("/images/team/olga.webp"),
   },
   {
     name: "Diana F.",
     role: "Nail Artist",
-    image: "/images/team/diana_f.webp",
+    image: assetPath("/images/team/diana_f.webp"),
   },
   {
     name: "Kate",
     role: "Nail Artist",
-    image: "/images/team/kate.webp",
+    image: assetPath("/images/team/kate.webp"),
   },
   {
     name: "Sofiia",
     role: "Nail Artist",
-    image: "/images/team/sofiia.webp",
+    image: assetPath("/images/team/sofiia.webp"),
   },
 ];
 
@@ -61,7 +63,7 @@ export default function Team() {
 
           <div className={styles.teamImage}>
             <Image
-              src="/images/team/team_2.webp"
+              src={assetPath("/images/team/team_2.webp")}
               alt="House of Nails team"
               fill
               sizes="(max-width: 767px) 100vw, 1200px"

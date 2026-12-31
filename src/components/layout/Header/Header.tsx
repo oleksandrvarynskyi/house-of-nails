@@ -4,6 +4,8 @@ import { useState } from "react";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 import styles from "./Header.module.css";
 
+import { assetPath } from "@/utils/assetPath";
+
 const navigation = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
@@ -24,7 +26,7 @@ export default function Header() {
           onClick={() => setIsOpen(false)}
         >
           <img
-            src="/images/brand/logo.webp"
+            src={assetPath("/images/brand/logo.webp")}
             alt="House of Nails Boutique"
             className={styles.logoImage}
           />

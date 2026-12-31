@@ -1,6 +1,8 @@
 import { ArrowUpRight } from "lucide-react";
 import styles from "./Hero.module.css";
 
+import { assetPath } from "@/utils/assetPath";
+
 export default function Hero() {
   return (
     <section id="home" className={styles.hero}>
@@ -38,14 +40,14 @@ export default function Hero() {
 
           <div className={styles.mainImage}>
             <img
-              src="/images/hero/hero-main.webp"
+              src={assetPath("/images/hero/hero-main.webp")}
               alt="French manicure by House of Nails"
             />
           </div>
 
           <div className={styles.secondaryImage}>
             <img
-              src="/images/hero/hero-secondary.webp"
+              src={assetPath("/images/hero/hero-secondary.webp")}
               alt="Pastel green manicure by House of Nails"
             />
           </div>
